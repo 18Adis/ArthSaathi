@@ -1,4 +1,4 @@
-# Arth Saathi 2.0
+# Arth Saathi 
 
 A multilingual, accessible financial literacy and everyday money-management application built with **Flutter, FastAPI, Sarvam AI, hybrid RAG, PostgreSQL and Redis**. Designed for students, workers, farmers and anyone who wants to understand everyday financial concepts in simple language.
 
