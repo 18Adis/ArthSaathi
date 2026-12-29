@@ -216,3 +216,61 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Arth Saathi 2.0 project exclusions
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+!.env.docker.example
+**/.env
+**/.env.*
+!**/.env.example
+!/.env.docker.example
+**/local.properties
+**/key.properties
+*.pem
+*.key
+*.jks
+*.keystore
+*.p12
+
+# Python, Flutter, IDE and OS generated files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+/flutter/
+.dart_tool/
+.flutter-plugins-dependencies
+.gradle/
+.kotlin/
+.idea/
+.vscode/
+*.iml
+build/
+coverage/
+ephemeral/
+Pods/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+Thumbs.db
+*.log
+*.apk
+*.aab
+*.ipa
+
+# Private runtime data and backup files
+.*backups/
+**/.*backups/
+*.db
+*.sqlite*
+*.wav
+*.mp3
+*.m4a
+backend/evaluation/ai_benchmark_*.json
+
+# The checked-in published-source index and official RBI PDF are not user uploads.

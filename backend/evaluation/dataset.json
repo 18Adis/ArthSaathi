@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is a budget?",
+    "language": "English",
+    "relevant_pages": [7]
+  },
+  {
+    "question": "What is APR in a digital loan?",
+    "language": "English",
+    "relevant_pages": [53]
+  },
+  {
+    "question": "क्रेडिट स्कोर क्या है?",
+    "language": "Hindi",
+    "relevant_pages": [11]
+  },
+  {
+    "question": "महँगाई का क्या मतलब है?",
+    "language": "Hindi",
+    "relevant_pages": [21]
+  },
+  {
+    "question": "યુપીઆઈ શું છે?",
+    "language": "Gujarati",
+    "relevant_pages": [29]
+  },
+  {
+    "question": "બેંક ખાતું નિષ્ક્રિય ક્યારે ગણાય?",
+    "language": "Gujarati",
+    "relevant_pages": [15]
+  },
+  {
+    "question": "चक्रवाढ व्याज म्हणजे काय?",
+    "language": "Marathi",
+    "relevant_pages": [19, 20]
+  },
+  {
+    "question": "बँकेच्या ठेवींना विमा कोण देते?",
+    "language": "Marathi",
+    "relevant_pages": [41]
+  },
+  {
+    "question": "யுபிஐ மூலம் பணம் அனுப்பும்போது என்ன சரிபார்க்க வேண்டும்?",
+    "language": "Tamil",
+    "relevant_pages": [30]
+  },
+  {
+    "question": "ஏடிஎம் பின் எண்ணை மற்றவர்களுடன் பகிரலாமா?",
+    "language": "Tamil",
+    "relevant_pages": [33]
+  },
+  {
+    "question": "കാഴ്ച പരിമിതിയുള്ളവർക്ക് നോട്ടിന്റെ മൂല്യം തിരിച്ചറിയാൻ ഏത് ആപ്പ് ഉപയോഗിക്കാം?",
+    "language": "Malayalam",
+    "relevant_pages": [54]
+  },
+  {
+    "question": "ആർബിഐയോട് പരാതി നൽകാൻ ഏത് ഓൺലൈൻ പോർട്ടൽ ഉപയോഗിക്കാം?",
+    "language": "Malayalam",
+    "relevant_pages": [45, 46]
+  }
+]

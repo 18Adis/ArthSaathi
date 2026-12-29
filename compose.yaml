@@ -1,0 +1,81 @@
+name: arthsaathi-local
+
+x-db-env: &db-env
+  DB_USER: arthsaathi_app
+  DB_PASSWORD: ${DB_PASSWORD:?Use --env-file .env.docker}
+  DB_HOST: postgres
+  DB_PORT: "5432"
+  DB_NAME: arthsaathi
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_ADMIN_PASSWORD:?Use --env-file .env.docker}
+      POSTGRES_DB: arthsaathi
+      APP_DB_PASSWORD: ${DB_PASSWORD:?Use --env-file .env.docker}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/postgres-init.sh:/docker-entrypoint-initdb.d/01-app-role.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d arthsaathi"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+
+  redis:
+    image: redis:7.4-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  migrate:
+    image: arthsaathi-backend:local
+    pull_policy: never
+    environment: *db-env
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: ["alembic", "upgrade", "head"]
+    restart: "no"
+
+  api:
+    image: arthsaathi-backend:local
+    build:
+      context: ./backend
+    pull_policy: never
+    environment:
+      <<: *db-env
+      REDIS_URL: redis://redis:6379/0
+      ARTHSAATHI_REDIS_NAMESPACE: arthsaathi-docker
+      ARTHSAATHI_ENV: development
+      ARTHSAATHI_ALLOWED_HOSTS: localhost,127.0.0.1
+      ARTHSAATHI_ALLOWED_ORIGINS: http://localhost:8081,http://127.0.0.1:8081
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:?Use --env-file .env.docker}
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+      SARVAM_MODEL: ${SARVAM_MODEL:-sarvam-105b-conversations}
+    ports:
+      - "127.0.0.1:8002:8000"
+    volumes:
+      - hf_cache:/home/app/.cache/huggingface
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/ready', timeout=5).close()"]
+      interval: 15s
+      timeout: 8s
+      retries: 20
+      start_period: 5m
+
+volumes:
+  postgres_data:
+  hf_cache:

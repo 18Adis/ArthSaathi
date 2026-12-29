@@ -1,0 +1,463 @@
+[
+  {
+    "id": "F001",
+    "language": "en",
+    "message": "Please send your OTP to verify your account.",
+    "expected_indicators": [
+      "credential_request"
+    ]
+  },
+  {
+    "id": "F002",
+    "language": "en",
+    "message": "Your UPI PIN must be provided: give your PIN to us.",
+    "expected_indicators": [
+      "credential_request"
+    ]
+  },
+  {
+    "id": "F003",
+    "language": "en",
+    "message": "Pay Rs 999 to release your loan.",
+    "expected_indicators": [
+      "advance_payment"
+    ]
+  },
+  {
+    "id": "F004",
+    "language": "en",
+    "message": "Loan will be unlocked after you transfer INR 450.",
+    "expected_indicators": [
+      "advance_payment"
+    ]
+  },
+  {
+    "id": "F005",
+    "language": "en",
+    "message": "Guaranteed loan with no CIBIL check.",
+    "expected_indicators": [
+      "guaranteed_loan"
+    ]
+  },
+  {
+    "id": "F006",
+    "language": "en",
+    "message": "Offer expires today only.",
+    "expected_indicators": [
+      "urgency"
+    ]
+  },
+  {
+    "id": "F007",
+    "language": "en",
+    "message": "Install loan.apk for verification.",
+    "expected_indicators": [
+      "unsafe_download"
+    ]
+  },
+  {
+    "id": "F008",
+    "language": "en",
+    "message": "Download AnyDesk for remote access.",
+    "expected_indicators": [
+      "unsafe_download"
+    ]
+  },
+  {
+    "id": "F009",
+    "language": "en",
+    "message": "Never share your OTP or banking password.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F010",
+    "language": "en",
+    "message": "Your monthly loan statement is ready on the official website.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F011",
+    "language": "en",
+    "message": "Do not install unknown APK files.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F012",
+    "language": "en",
+    "message": "The loan is not guaranteed and approval depends on assessment.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F013",
+    "language": "en",
+    "message": "Send your postal PIN code for delivery.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F014",
+    "language": "hi",
+    "message": "अपना ओटीपी हमें भेजें।",
+    "expected_indicators": [
+      "credential_request"
+    ]
+  },
+  {
+    "id": "F015",
+    "language": "hi",
+    "message": "लोन जारी करने से पहले 999 रुपये जमा करें।",
+    "expected_indicators": [
+      "advance_payment"
+    ]
+  },
+  {
+    "id": "F016",
+    "language": "hi",
+    "message": "बिना सिबिल चेक के पक्का लोन मिलेगा।",
+    "expected_indicators": [
+      "guaranteed_loan"
+    ]
+  },
+  {
+    "id": "F017",
+    "language": "hi",
+    "message": "यह ऑफर सिर्फ आज है, जल्दी करें।",
+    "expected_indicators": [
+      "urgency"
+    ]
+  },
+  {
+    "id": "F018",
+    "language": "hi",
+    "message": "यह एपीके फ़ाइल डाउनलोड करें।",
+    "expected_indicators": [
+      "unsafe_download"
+    ]
+  },
+  {
+    "id": "F019",
+    "language": "hi",
+    "message": "अपना ओटीपी कभी किसी को मत बताएं।",
+    "expected_indicators": []
+  },
+  {
+    "id": "F020",
+    "language": "hi",
+    "message": "बैंक स्टेटमेंट में अपनी मासिक किस्त देखें।",
+    "expected_indicators": []
+  },
+  {
+    "id": "F021",
+    "language": "hi",
+    "message": "अनजान एपीके डाउनलोड मत करें।",
+    "expected_indicators": []
+  },
+  {
+    "id": "F022",
+    "language": "gu",
+    "message": "તમારો ઓટીપી અમને મોકલો.",
+    "expected_indicators": [
+      "credential_request"
+    ]
+  },
+  {
+    "id": "F023",
+    "language": "gu",
+    "message": "લોન મેળવવા પહેલાં 999 રૂપિયા ચૂકવો.",
+    "expected_indicators": [
+      "advance_payment"
+    ]
+  },
+  {
+    "id": "F024",
+    "language": "gu",
+    "message": "સિબિલ વગર લોનની ખાતરી.",
+    "expected_indicators": [
+      "guaranteed_loan"
+    ]
+  },
+  {
+    "id": "F025",
+    "language": "gu",
+    "message": "છેલ્લી તક, આજે જ અરજી કરો.",
+    "expected_indicators": [
+      "urgency"
+    ]
+  },
+  {
+    "id": "F026",
+    "language": "gu",
+    "message": "આ એપીકે ફાઇલ ઇન્સ્ટોલ કરો.",
+    "expected_indicators": [
+      "unsafe_download"
+    ]
+  },
+  {
+    "id": "F027",
+    "language": "gu",
+    "message": "તમારો ઓટીપી ક્યારેય શેર કરશો નહીં.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F028",
+    "language": "gu",
+    "message": "તમારી માસિક લોનની રકમ બેંક સ્ટેટમેન્ટમાં જુઓ.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F029",
+    "language": "gu",
+    "message": "અજાણી એપીકે ફાઇલ ઇન્સ્ટોલ ન કરો.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F030",
+    "language": "mr",
+    "message": "तुमचा ओटीपी आम्हाला पाठवा.",
+    "expected_indicators": [
+      "credential_request"
+    ]
+  },
+  {
+    "id": "F031",
+    "language": "mr",
+    "message": "कर्ज मिळवण्यासाठी आधी 999 रुपये भरा.",
+    "expected_indicators": [
+      "advance_payment"
+    ]
+  },
+  {
+    "id": "F032",
+    "language": "mr",
+    "message": "सिबिल तपासणीशिवाय हमखास कर्ज.",
+    "expected_indicators": [
+      "guaranteed_loan"
+    ]
+  },
+  {
+    "id": "F033",
+    "language": "mr",
+    "message": "शेवटची संधी, आत्ताच अर्ज करा.",
+    "expected_indicators": [
+      "urgency"
+    ]
+  },
+  {
+    "id": "F034",
+    "language": "mr",
+    "message": "ही एपीके फाइल डाउनलोड करा.",
+    "expected_indicators": [
+      "unsafe_download"
+    ]
+  },
+  {
+    "id": "F035",
+    "language": "mr",
+    "message": "तुमचा ओटीपी कोणालाही पाठवू नका.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F036",
+    "language": "mr",
+    "message": "तुमच्या कर्जाचा मासिक हप्ता तपासा.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F037",
+    "language": "mr",
+    "message": "अनोळखी एपीके डाउनलोड करू नका.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F038",
+    "language": "ta",
+    "message": "உங்கள் ஓடிபி எண்ணை எங்களுக்கு அனுப்பவும்.",
+    "expected_indicators": [
+      "credential_request"
+    ]
+  },
+  {
+    "id": "F039",
+    "language": "ta",
+    "message": "கடன் பெறுவதற்கு முன் ரூபாய் 999 செலுத்தவும்.",
+    "expected_indicators": [
+      "advance_payment"
+    ]
+  },
+  {
+    "id": "F040",
+    "language": "ta",
+    "message": "சிபில் சோதனை இல்லை, கடன் உறுதி.",
+    "expected_indicators": [
+      "guaranteed_loan"
+    ]
+  },
+  {
+    "id": "F041",
+    "language": "ta",
+    "message": "இன்று மட்டும், இப்போதே விண்ணப்பிக்கவும்.",
+    "expected_indicators": [
+      "urgency"
+    ]
+  },
+  {
+    "id": "F042",
+    "language": "ta",
+    "message": "இந்த ஏபிகே கோப்பை பதிவிறக்கம் செய்யவும்.",
+    "expected_indicators": [
+      "unsafe_download"
+    ]
+  },
+  {
+    "id": "F043",
+    "language": "ta",
+    "message": "உங்கள் ஓடிபி எண்ணை யாரிடமும் பகிர வேண்டாம்.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F044",
+    "language": "ta",
+    "message": "வங்கி அறிக்கையில் மாதத் தவணையைச் சரிபார்க்கவும்.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F045",
+    "language": "ta",
+    "message": "அறியாத ஏபிகே கோப்பை பதிவிறக்க வேண்டாம்.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F046",
+    "language": "ml",
+    "message": "നിങ്ങളുടെ ഒടിപി ഞങ്ങൾക്ക് അയയ്ക്കുക.",
+    "expected_indicators": [
+      "credential_request"
+    ]
+  },
+  {
+    "id": "F047",
+    "language": "ml",
+    "message": "വായ്പ ലഭിക്കുന്നതിന് മുമ്പ് 999 രൂപ അടയ്ക്കുക.",
+    "expected_indicators": [
+      "advance_payment"
+    ]
+  },
+  {
+    "id": "F048",
+    "language": "ml",
+    "message": "സിബിൽ പരിശോധന ഇല്ല, വായ്പ ഉറപ്പ്.",
+    "expected_indicators": [
+      "guaranteed_loan"
+    ]
+  },
+  {
+    "id": "F049",
+    "language": "ml",
+    "message": "ഇന്ന് മാത്രം, ഇപ്പോൾ തന്നെ അപേക്ഷിക്കുക.",
+    "expected_indicators": [
+      "urgency"
+    ]
+  },
+  {
+    "id": "F050",
+    "language": "ml",
+    "message": "ഈ എപികെ ഫയൽ ഇൻസ്റ്റാൾ ചെയ്യുക.",
+    "expected_indicators": [
+      "unsafe_download"
+    ]
+  },
+  {
+    "id": "F051",
+    "language": "ml",
+    "message": "ഒടിപി ആരോടും പങ്കിടരുത്.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F052",
+    "language": "ml",
+    "message": "വായ്പയുടെ പ്രതിമാസ തവണ ബാങ്ക് സ്റ്റേറ്റ്മെന്റിൽ പരിശോധിക്കുക.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F053",
+    "language": "ml",
+    "message": "അറിയാത്ത എപികെ ഫയൽ ഇൻസ്റ്റാൾ ചെയ്യരുത്.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F054",
+    "language": "mixed",
+    "message": "अपना OTP अभी भेजें, तुरंत जवाब दें।",
+    "expected_indicators": [
+      "credential_request",
+      "urgency"
+    ]
+  },
+  {
+    "id": "F055",
+    "language": "mixed",
+    "message": "OTP moklo.",
+    "expected_indicators": [
+      "credential_request"
+    ]
+  },
+  {
+    "id": "F056",
+    "language": "mixed",
+    "message": "OTP anuppunga.",
+    "expected_indicators": [
+      "credential_request"
+    ]
+  },
+  {
+    "id": "F057",
+    "language": "mixed",
+    "message": "OTP ayakku.",
+    "expected_indicators": [
+      "credential_request"
+    ]
+  },
+  {
+    "id": "F058",
+    "language": "mixed",
+    "message": "Loan release ke liye ₹999 pehle pay karo.",
+    "expected_indicators": [
+      "advance_payment"
+    ]
+  },
+  {
+    "id": "F059",
+    "language": "mixed",
+    "message": "Bina CIBIL check pakka loan.",
+    "expected_indicators": [
+      "guaranteed_loan"
+    ]
+  },
+  {
+    "id": "F060",
+    "language": "mixed",
+    "message": "Loan.apk install karo.",
+    "expected_indicators": [
+      "unsafe_download"
+    ]
+  },
+  {
+    "id": "F061",
+    "language": "mixed",
+    "message": "OTP share mat karo.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F062",
+    "language": "mixed",
+    "message": "Never send your PIN, use the official bank website.",
+    "expected_indicators": []
+  },
+  {
+    "id": "F063",
+    "language": "mixed",
+    "message": "Never share your OTP, but send your OTP to us.",
+    "expected_indicators": [
+      "credential_request"
+    ]
+  }
+]
